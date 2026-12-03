@@ -1,0 +1,2 @@
+FROM aap-ctl01.lab.local/de-supported-rhel9:latest
+RUN ansible-galaxy collection install servicenow.itsm -p /usr/share/ansible/collections
